@@ -1,1 +1,2 @@
 # Restaurant-Website
+"I built a fully responsive restaurant website using HTML, CSS, and JavaScript. It features multiple sections including a hero banner, about us, menu with pricing, chef profiles, testimonials, an image gallery, a functional reservation form, and contact information. The site uses modern CSS techniques like Flexbox and Grid for layouts, includes smooth scroll animations, form validation, and works seamlessly across all devices without requiring any backend or database."
